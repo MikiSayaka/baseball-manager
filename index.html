@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<!-- {{{ HEAD -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>壘球隊員名單與成績管理系統</title>
+  <!-- 完全無網路依賴的原生 CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- }}} -->
+<!-- {{{ BODY -->
+<body>
+
+  <!-- {{{ HEADER -->
+  <header class="app-header">
+    <div class="logo">
+      <span class="icon">⚾</span>
+      <h1>壘球隊務管理</h1>
+    </div>
+    <div class="current-date" id="header-date">2026-07-22</div>
+  </header>
+  <!-- }}} -->
+
+  <!-- {{{ MAIN CONTENT -->
+  <main class="app-content">
+    <!-- {{{ 1. 球員名冊區 -->
+    <section id="section-roster" class="app-section active">
+      <h2><span>👥</span> 球員名冊</h2>
+      <p>在這裡新增與管理隊員資料...</p>
+    </section>
+    <!-- }}} -->
+
+    <!-- {{{ 2. 出席簽到區 -->
+    <section id="section-attendance" class="app-section">
+      <h2><span>📅</span> 出席簽到</h2>
+      <p>記錄比賽或練球的球員出席狀態...</p>
+    </section>
+    <!-- }}} -->
+
+    <!-- {{{ 3. 打序與守備區 -->
+    <section id="section-lineup" class="app-section">
+      <h2><span>📋</span> 打序與守備</h2>
+      <p>安排本日打序與守備位置...</p>
+    </section>
+    <!-- }}} -->
+
+    <!-- {{{ 4. 成績看板區 -->
+    <section id="section-stats" class="app-section">
+      <h2><span>📊</span> 數據統計</h2>
+      <p>賽後打擊成績登記與排行榜...</p>
+    </section>
+    <!-- }}} -->
+  </main>
+  <!-- }}} -->
+
+  <!-- {{{ NAVIGATION -->
+  <nav class="app-nav">
+    <a href="#roster" class="nav-item active" data-target="section-roster">
+      <span class="nav-icon">👥</span>
+      <span>球員名冊</span>
+    </a>
+    <a href="#attendance" class="nav-item" data-target="section-attendance">
+      <span class="nav-icon">📅</span>
+      <span>出席簽到</span>
+    </a>
+    <a href="#lineup" class="nav-item" data-target="section-lineup">
+      <span class="nav-icon">📋</span>
+      <span>打序守備</span>
+    </a>
+    <a href="#stats" class="nav-item" data-target="section-stats">
+      <span class="nav-icon">📊</span>
+      <span>數據統計</span>
+    </a>
+  </nav>
+  <!-- }}} -->
+
+  <!-- 我們的 JavaScript 檔案 -->
+  <script src="app.js"></script>
+</body>
+<!-- }}} -->
+</html>
